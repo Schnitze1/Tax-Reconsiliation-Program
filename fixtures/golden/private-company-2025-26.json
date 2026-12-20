@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "metadata": {
+    "id": "synthetic-private-company-2025-26",
+    "synthetic": true,
+    "prior_engagement_back_test": false,
+    "description": "Explicitly synthetic arithmetic and rule-boundary fixture. This is not a real or anonymised prior-engagement back-test.",
+    "source": "Authored for Release 1 Task 9 from the synthetic four-row trial-balance CSV and accepted manual example adjustments.",
+    "tax_rule_owner": "UNASSIGNED",
+    "approved_for_production": false
+  },
+  "scope": {
+    "entity_kind": "private_company",
+    "group_status": "standalone",
+    "period_start": "2025-07-01",
+    "period_end": "2026-06-30",
+    "currency": "AUD"
+  },
+  "trial_balance": {
+    "source_csv": "fixtures/trial-balance-2025-26.csv",
+    "gst_basis": "exclusive",
+    "expected_total_income": "1250000",
+    "expected_total_expenses": "765000",
+    "expected_accounting_profit": "485000",
+    "expected_comparative_income": "1100000",
+    "expected_comparative_expenses": "685000",
+    "expected_comparative_profit": "415000"
+  },
+  "adjustment_groups": [
+    {
+      "key": "depreciation",
+      "dependency": {
+        "key": "trial-balance",
+        "revision": 1
+      },
+      "management_accepted": true,
+      "components": [
+        {
+          "key": "accounting-depreciation",
+          "kind": "accounting_depreciation",
+          "amount": "40000",
+          "direction": "add_back",
+          "classification": "timing",
+          "origin": "manual",
+          "calculation_status": "manual_evidence_linked",
+          "evidence_reference": "synthetic-depreciation-workpaper"
+        },
+        {
+          "key": "tax-depreciation",
+          "kind": "tax_depreciation",
+          "amount": "10000",
+          "direction": "deduction",
+          "classification": "timing",
+          "origin": "manual",
+          "calculation_status": "manual_evidence_linked",
+          "evidence_reference": "synthetic-depreciation-workpaper"
+        }
+      ]
+    },
+    {
+      "key": "fines",
+      "dependency": {
+        "key": "trial-balance",
+        "revision": 1
+      },
+      "management_accepted": true,
+      "components": [
+        {
+          "key": "fines-add-back",
+          "kind": "fines_and_penalties",
+          "amount": "5000",
+          "direction": "add_back",
+          "classification": "permanent",
+          "origin": "manual",
+          "calculation_status": "manual_evidence_linked",
+          "evidence_reference": "synthetic-fines-workpaper"
+        }
+      ]
+    }
+  ],
+  "expected_reconciliation": {
+    "accounting_profit": "485000",
+    "add_backs": "45000",
+    "deductions": "10000",
+    "taxable_income_before_losses": "520000",
+    "permanent": "5000",
+    "timing": "30000",
+    "capital": "0",
+    "non_assessable": "0",
+    "net_effect": "35000"
+  },
+  "bre_variants": [
+    {
+      "id": "complete_eligible_25_percent",
+      "input": {
+        "aggregated_turnover": "1000000",
+        "assessable_income": "1000000",
+        "bre_passive_income": "250000",
+        "corporate_tax_entity_confirmed": true,
+        "aggregation_complete": true,
+        "passive_income_classification_complete": true
+      },
+      "expected": {
+        "status": "eligible",
+        "missing_fields": [],
+        "passive_ratio": "0.25",
+        "corporate_rate": "0.25",
+        "prima_facie_amount": "130000",
+        "not_final_tax_payable": true,
+        "losses_applied": false,
+        "offsets_applied": false
+      }
+    },
+    {
+      "id": "missing_evidence_has_no_numeric_comparison",
+      "input": {
+        "aggregated_turnover": null,
+        "assessable_income": null,
+        "bre_passive_income": null,
+        "corporate_tax_entity_confirmed": null,
+        "aggregation_complete": null,
+        "passive_income_classification_complete": null
+      },
+      "expected": {
+        "status": "insufficient_evidence",
+        "missing_fields": [
+          "aggregated_turnover",
+          "assessable_income",
+          "bre_passive_income",
+          "corporate_tax_entity_confirmed",
+          "aggregation_complete",
+          "passive_income_classification_complete"
+        ],
+        "passive_ratio": null,
+        "corporate_rate": null,
+        "prima_facie_amount": null,
+        "not_final_tax_payable": true,
+        "losses_applied": false,
+        "offsets_applied": false
+      }
+    },
+    {
+      "id": "turnover_49999999_99_and_exactly_80_percent_eligible",
+      "input": {
+        "aggregated_turnover": "49999999.99",
+        "assessable_income": "5",
+        "bre_passive_income": "4",
+        "corporate_tax_entity_confirmed": true,
+        "aggregation_complete": true,
+        "passive_income_classification_complete": true
+      },
+      "expected": {
+        "status": "eligible",
+        "missing_fields": [],
+        "passive_ratio": "0.8",
+        "corporate_rate": "0.25",
+        "prima_facie_amount": "130000",
+        "not_final_tax_payable": true,
+        "losses_applied": false,
+        "offsets_applied": false
+      }
+    },
+    {
+      "id": "turnover_exactly_50m_ineligible",
+      "input": {
+        "aggregated_turnover": "50000000",
+        "assessable_income": "5",
+        "bre_passive_income": "4",
+        "corporate_tax_entity_confirmed": true,
+        "aggregation_complete": true,
+        "passive_income_classification_complete": true
+      },
+      "expected": {
+        "status": "ineligible",
+        "missing_fields": [],
+        "passive_ratio": null,
+        "corporate_rate": "0.30",
+        "prima_facie_amount": "156000",
+        "not_final_tax_payable": true,
+        "losses_applied": false,
+        "offsets_applied": false
+      }
+    },
+    {
+      "id": "high_precision_5_vs_4_point_0000000000000000000000000001_ineligible",
+      "input": {
+        "aggregated_turnover": "49999999.99",
+        "assessable_income": "5",
+        "bre_passive_income": "4.0000000000000000000000000001",
+        "corporate_tax_entity_confirmed": true,
+        "aggregation_complete": true,
+        "passive_income_classification_complete": true
+      },
+      "expected": {
+        "status": "ineligible",
+        "missing_fields": [],
+        "passive_ratio": "0.8",
+        "corporate_rate": "0.30",
+        "prima_facie_amount": "156000",
+        "not_final_tax_payable": true,
+        "losses_applied": false,
+        "offsets_applied": false
+      }
+    }
+  ]
+}

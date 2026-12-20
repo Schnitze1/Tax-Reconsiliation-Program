@@ -1,0 +1,11 @@
+[workspace]
+members = [
+    "crates/tax-api",
+    "crates/tax-auth",
+    "crates/tax-contracts",
+    "crates/tax-domain",
+    "crates/tax-persistence",
+    "crates/tax-rag",
+    "crates/tax-web",
+]
+resolver = "2"

@@ -1,0 +1,5 @@
+account_code,description,section,current_amount,comparative_amount,unit,note_reference
+4000,Sales,income,1250000,1100000,dollars,3
+5000,Cost of sales,expense,720000,650000,dollars,
+6000,Accounting depreciation,expense,40000,35000,dollars,7
+6100,Fines and penalties,expense,5000,0,dollars,9

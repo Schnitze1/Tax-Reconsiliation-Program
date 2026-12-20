@@ -1,0 +1,10 @@
+D:\Repos\Tax Reconciliation Program\crates\tax-web\target/alpha-tests\wasm32-unknown-unknown\wasm-dev\deps\manganis-cad773d691c50a30.d: C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-0.7.10\src\lib.rs C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-0.7.10\src\macro_helpers.rs C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-0.7.10\src\android\mod.rs C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-0.7.10\src\../README.md
+
+D:\Repos\Tax Reconciliation Program\crates\tax-web\target/alpha-tests\wasm32-unknown-unknown\wasm-dev\deps\libmanganis-cad773d691c50a30.rlib: C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-0.7.10\src\lib.rs C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-0.7.10\src\macro_helpers.rs C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-0.7.10\src\android\mod.rs C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-0.7.10\src\../README.md
+
+D:\Repos\Tax Reconciliation Program\crates\tax-web\target/alpha-tests\wasm32-unknown-unknown\wasm-dev\deps\libmanganis-cad773d691c50a30.rmeta: C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-0.7.10\src\lib.rs C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-0.7.10\src\macro_helpers.rs C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-0.7.10\src\android\mod.rs C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-0.7.10\src\../README.md
+
+C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-0.7.10\src\lib.rs:
+C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-0.7.10\src\macro_helpers.rs:
+C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-0.7.10\src\android\mod.rs:
+C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-0.7.10\src\../README.md:

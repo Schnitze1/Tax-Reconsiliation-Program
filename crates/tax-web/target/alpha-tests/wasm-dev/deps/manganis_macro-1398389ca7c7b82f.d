@@ -1,0 +1,10 @@
+D:\Repos\Tax Reconciliation Program\crates\tax-web\target/alpha-tests\wasm-dev\deps\manganis_macro-1398389ca7c7b82f.d: C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-macro-0.7.10\src\lib.rs C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-macro-0.7.10\src\asset.rs C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-macro-0.7.10\src\css_module.rs C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-macro-0.7.10\src\ffi.rs C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-macro-0.7.10\src\linker.rs C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-macro-0.7.10\src\../README.md
+
+D:\Repos\Tax Reconciliation Program\crates\tax-web\target/alpha-tests\wasm-dev\deps\manganis_macro-1398389ca7c7b82f.dll: C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-macro-0.7.10\src\lib.rs C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-macro-0.7.10\src\asset.rs C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-macro-0.7.10\src\css_module.rs C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-macro-0.7.10\src\ffi.rs C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-macro-0.7.10\src\linker.rs C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-macro-0.7.10\src\../README.md
+
+C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-macro-0.7.10\src\lib.rs:
+C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-macro-0.7.10\src\asset.rs:
+C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-macro-0.7.10\src\css_module.rs:
+C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-macro-0.7.10\src\ffi.rs:
+C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-macro-0.7.10\src\linker.rs:
+C:\Users\Shadd\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\manganis-macro-0.7.10\src\../README.md:

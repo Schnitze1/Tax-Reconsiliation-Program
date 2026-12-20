@@ -1,0 +1,48 @@
+name: tax-reconciliation-local
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg17
+    container_name: tax-reconciliation-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-tax_reconciliation}
+      POSTGRES_USER: ${POSTGRES_USER:-tax_admin}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-tax_admin_dev_password}
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - ./.docker/pgdata:/var/lib/postgresql/data
+      - ./db/bootstrap.sql:/docker-entrypoint-initdb.d/010-bootstrap.sql:ro
+      - ./db/enable-vector.sql:/docker-entrypoint-initdb.d/020-enable-vector.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$${POSTGRES_USER}\" -d \"$${POSTGRES_DB}\""]
+      interval: 2s
+      timeout: 2s
+      retries: 30
+      start_period: 5s
+
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.8.2
+    container_name: tax-reconciliation-keycloak
+    restart: unless-stopped
+    command:
+      - start-dev
+      - --import-realm
+      - --health-enabled=true
+      - --hostname=http://127.0.0.1:8081
+    environment:
+      # LOCAL DEVELOPMENT ONLY. Never reuse these credentials elsewhere.
+      KC_BOOTSTRAP_ADMIN_USERNAME: ${KEYCLOAK_ADMIN:-tax_keycloak_admin_local_only}
+      KC_BOOTSTRAP_ADMIN_PASSWORD: ${KEYCLOAK_ADMIN_PASSWORD:-tax_keycloak_admin_dev_password}
+    ports:
+      - "127.0.0.1:8081:8080"
+    volumes:
+      - ./infra/keycloak/realm-tax-reconciliation.json:/opt/keycloak/data/import/realm-tax-reconciliation.json:ro
+      - ./infra/keycloak/healthcheck.sh:/opt/keycloak/healthcheck.sh:ro
+    healthcheck:
+      test: ["CMD", "/bin/bash", "/opt/keycloak/healthcheck.sh"]
+      interval: 5s
+      timeout: 3s
+      retries: 40
+      start_period: 20s

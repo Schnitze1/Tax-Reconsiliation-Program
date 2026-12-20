@@ -4,16 +4,6 @@
 
 TaxCut explores a traceable path from a company trial balance to taxable income before brought-forward losses. The workspace combines a deterministic reconciliation engine, an Axum/PostgreSQL local-development vertical slice, and a polished Dioxus browser walkthrough for demonstrating the intended preparer and reviewer experience.
 
-The repository is **working demonstration software, not a production tax product**. In particular, the guided browser demo and the connected local vertical slice have different persistence, authentication, and calculation boundaries; the sections below distinguish them rather than treating every screen as a production implementation.
-
-> **DEMONSTRATION ONLY — SYNTHETIC DATA AND UNSIGNED DRAFT RULES**
->
-> - Use synthetic information only. Do not enter real client, employee, credential, or tax information into the guided demo.
-> - The browser guided demo is a **client-side walkthrough**. Its sign-in, MFA, recovery-code, assistant, approval, snapshot, and audit presentations are not production security or production services.
-> - The Tax Rule Owner is **UNASSIGNED**. The `au-bre-2024-25-draft` and `au-bre-2025-26-draft` evaluators have no production tax-rule approval or tax/legal sign-off.
-> - Outputs are not final tax payable, are not ATO lodgements, and do not apply brought-forward losses or offsets.
-> - No production AI treatment generation, OCR pipeline, production authentication/persistence, production deployment, or validated tax/legal correctness is claimed.
-
 ## Contents
 
 - [What is in the repository](#what-is-in-the-repository)
